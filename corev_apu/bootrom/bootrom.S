@@ -7,6 +7,8 @@ _start:
 # to generates code compatible with both versions.
   li s0, 1
   slli s0, s0, 31
+  slli s0, s0, 32
+  srli s0, s0, 32
   csrr a0, mhartid
   la a1, _dtb
   jr s0
